@@ -421,6 +421,8 @@ select k.id, k.reb_id, k.first_name, k.last_name, k.email_norm as email, k.phone
        coalesce(i.incidents_12m, 0)::int as incidents_12m,
        coalesce(st.stays, 0)::int        as stays_count,
        coalesce(st.contracted_rent, 0)   as contracted_rent_eur,          -- monthly rent x 10 months, all stays
+       case when coalesce(st.contracted_rent, 0) > 0 then                 -- 1 = top 10% of everyone who ever lived here
+         ceil(cume_dist() over (partition by coalesce(st.contracted_rent, 0) > 0 order by st.contracted_rent desc) * 10)::int end as value_decile,
        cs.room_number as current_room, cs.room_type as current_room_type, cs.payer as current_payer,
        exists (select 1 from contact_source_link l join src_web_applications w on w.application_id = l.source_row_id
                where l.source_name = 'web' and l.contact_id = k.id
@@ -494,7 +496,7 @@ declare
   cond text := 'true'; r jsonb; f text; op text; v jsonb;
   text_fields text[] := array['lifecycle_stage', 'nationality', 'university', 'current_room_type', 'current_payer', 'acquisition_channel'];
   bool_fields text[] := array['applied_next_year', 'in_holdout', 'has_phone'];
-  num_fields  text[] := array['stays_count', 'events_12m', 'incidents_12m', 'months_since_last_interaction', 'contracted_rent_eur', 'interactions'];
+  num_fields  text[] := array['stays_count', 'events_12m', 'incidents_12m', 'months_since_last_interaction', 'contracted_rent_eur', 'interactions', 'value_decile'];
 begin
   for r in select * from jsonb_array_elements(coalesce(def -> 'rules', '[]'::jsonb)) loop
     f := r ->> 'field'; op := r ->> 'op'; v := r -> 'value';
