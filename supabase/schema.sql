@@ -14,7 +14,7 @@
 -- =====================================================================================
 
 -- ------------------------------------------------------------------ 0. clean re-run
-drop view if exists dq_panel, resolution_summary, audience_base, contact_profile, interaction, stay cascade;
+drop view if exists insight_channel, insight_renewal, insight_events, dq_panel, resolution_summary, audience_base, contact_profile, interaction, stay cascade;
 drop table if exists segment, review_queue, unresolved_source_row, contact_source_link, contact_identifier, contact, settings cascade;
 drop table if exists src_web_applications, src_portal_leads, src_frontdesk cascade;
 
@@ -530,6 +530,29 @@ begin
   return query execute 'select (select count(*)::int from contact_profile where ' || _segment_where(def) || '),'
                     || ' (select count(*)::int from audience_base where ' || _segment_where(def) || ')';
 end $$;
+
+-- ------------------------------------------------------------------ 9b. the three business questions
+-- Which channel brings people who actually move in?
+create view insight_channel with (security_invoker = true) as
+select acquisition_channel, count(*)::int as people,
+       count(*) filter (where stays_count > 0)::int as became_residents,
+       round(100.0 * count(*) filter (where stays_count > 0) / count(*), 1) as conversion_pct
+from contact_profile group by 1 order by became_residents desc, people desc;
+
+-- Who renews? Residents of each year who signed again for the following year.
+create view insight_renewal with (security_invoker = true) as
+select s.academic_year, count(*)::int as residents,
+       count(*) filter (where exists (select 1 from stay n where n.contact_id = s.contact_id
+              and n.academic_year = (left(s.academic_year, 4)::int + 1) || '-' || lpad(((left(s.academic_year, 4)::int + 2) % 100)::text, 2, '0')))::int as renewed
+from stay s join contact k on k.id = s.contact_id and k.merged_into is null
+group by 1 order by 1;
+
+-- Do residents who come to events apply again more often?
+create view insight_events with (security_invoker = true) as
+select case when events_12m > 0 then 'Came to at least one event' else 'No events in 12 months' end as group_name,
+       count(*)::int as residents, count(*) filter (where applied_next_year)::int as applied_next_year,
+       round(100.0 * count(*) filter (where applied_next_year) / count(*), 1) as applied_pct
+from contact_profile where lifecycle_stage in ('resident', 'renewing') group by 1 order by 1;
 
 -- ------------------------------------------------------------------ 10. access: read-only public demo
 -- The app uses only the anon (publishable) key. It can read everything, save segments, and nothing else.

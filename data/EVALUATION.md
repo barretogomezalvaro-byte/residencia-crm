@@ -8,18 +8,18 @@ in-memory Postgres and are scored against `data/ground_truth.csv` (the true pers
 | Pass | Rule | Source rows |
 |---|---|---|
 | 1 | Same email | 86 |
-| 2 | Same phone + first name (or room) | 846 |
-| 3 | Front desk: name + room + year | 565 |
+| 2 | Same phone + first name (or room) | 805 |
+| 3 | Front desk: name + room + year | 389 |
 | 4 | Sent to review (name + move-in date) | 31 |
-| 5 | New person | 361 |
-| – | Unresolved (rule refuses to guess) | 4 |
+| 5 | New person | 362 |
+| – | Unresolved (rule refuses to guess) | 5 |
 
 ## Against the truth
 
 | Check | Result |
 |---|---|
 | Real people behind the source rows | 356 |
-| People in the CRM after resolution | 392 |
+| People in the CRM after resolution | 393 |
 | **CRM records that mix two different real people (false merges)** | **0** |
 | Real people still split across more than one record | 40 |
 | … of which are waiting in the review queue | 27 |
@@ -29,18 +29,18 @@ in-memory Postgres and are scored against `data/ground_truth.csv` (the true pers
 
 ## Idempotency
 
-Second run: 1889 already linked, 4 unresolved. Contacts before / after re-running: 392 / 392.
+Second run: 1673 already linked, 5 unresolved. Contacts before / after re-running: 393 / 393.
 
 ## Data-quality panel (same view the app shows)
 
-- active_contacts: 392
+- active_contacts: 393
 - usable_email: 275
 - consented: 193
-- source_rows: 1893
-- source_rows_linked: 1889
-- duplicates_merged: 1497
+- source_rows: 1678
+- source_rows_linked: 1673
+- duplicates_merged: 1280
 - records_merged_after_review: 0
-- unresolved_rows: 4
+- unresolved_rows: 5
 - no_interaction_24m: 11
 - reachable_on_no_channel: 58
 - reviews_open: 31
@@ -50,6 +50,6 @@ Second run: 1889 already linked, 4 unresolved. Contacts before / after re-runnin
 
 - Renewal window 2027-28: 93 match the rule, 65 reachable after the consent floor
 - Top decile: priority room booking: 15 match the rule, 11 reachable after the consent floor
-- Applicants who never signed: conversion: 35 match the rule, 27 reachable after the consent floor
+- Applicants who never signed: conversion: 37 match the rule, 29 reachable after the consent floor
 
 **Overall: PASS**

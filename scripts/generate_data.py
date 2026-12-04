@@ -169,7 +169,8 @@ for p in applicants_only:
     add_web(p, rand_date(year_start(y) - dt.timedelta(days=200), year_start(y) - dt.timedelta(days=20)), y,
             random.choices(['submitted', 'accepted', 'withdrawn'], [3, 2, 4])[0])
 # renewals for 2027-28 already submitted by 22 current residents
-for p in random.sample(cohort['2026-27'], 22):
+renewers = random.sample(cohort['2026-27'], 22)
+for p in renewers:
     add_web(p, rand_date(dt.date(2026, 10, 15), dt.date(2026, 12, 3)), '2027-28', 'submitted')
 D['renewal applications for 2027-28 already submitted'] = 22
 # double submissions: same form sent twice, seconds apart (different application_id)
@@ -252,7 +253,9 @@ for s in stays:
     tm = lambda d: dt.datetime.combine(d, dt.time(random.randint(9, 21), random.choice([0, 15, 30, 45])))
     add_fd(p, tm(ys + dt.timedelta(days=random.randint(0, 6))), s['room'], 'check_in', 'Keys and welcome pack', random.random() > 0.25)
     end = min(dt.date(ys.year + 1, 6, 30), TODAY)
-    for _ in range(random.choices([0, 1, 2, 3, 4, 5], [15, 20, 25, 20, 12, 8])[0]):
+    # residents who end up renewing are, on average, more involved in residence life
+    w = [8, 15, 25, 25, 15, 12] if (y == '2026-27' and any(p is r for r in renewers)) else [35, 25, 20, 10, 6, 4]
+    for _ in range(random.choices([0, 1, 2, 3, 4, 5], w)[0]):
         d = rand_date(ys + dt.timedelta(days=10), end)
         add_fd(p, tm(d), s['room'], 'event', random.choice(EVENTS), random.random() > 0.55)
     if random.random() < 0.12:

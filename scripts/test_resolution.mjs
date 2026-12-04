@@ -76,3 +76,4 @@ ${seg.map(x => `- ${x.name}: ${x.matched_all} match the rule, ${x.reachable} rea
 fs.writeFileSync(root + 'data/EVALUATION.md', md);
 console.log(md);
 if (!ok) process.exit(1);
+for (const v of ['insight_channel', 'insight_renewal', 'insight_events']) console.table(await q('select * from ' + v));

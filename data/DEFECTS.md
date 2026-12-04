@@ -6,8 +6,8 @@ Written by `scripts/generate_data.py` (seed 20261204). All data is invented.
 |---|---|
 | web_applications | 400 |
 | portal_leads | 199 |
-| frontdesk | 1294 |
-| **total source rows** | **1893** |
+| frontdesk | 1079 |
+| **total source rows** | **1678** |
 
 **Real people behind those rows: 356.** The CRM should end with a number close to this, and every gap is explained by the defects below.
 
@@ -25,9 +25,9 @@ Written by `scripts/generate_data.py` (seed 20261204). All data is invented.
 | portal leads without phone for people who also applied on the web (same name and move-in date -> review queue) | 27 |
 | portal-only people who enquired on two portals (same phone) | 20 |
 | false friends: different person, same full name and move-in date as a resident, no phone (must NOT be merged) | 4 |
-| front desk names with accents dropped | 137 |
-| front desk rows with no phone (identifiable only by room + name + academic year, or not at all) | 568 |
-| front desk names written "SURNAME, NAME" in capitals | 316 |
+| front desk names with accents dropped | 139 |
+| front desk rows with no phone (identifiable only by room + name + academic year, or not at all) | 393 |
+| front desk names written "SURNAME, NAME" in capitals | 275 |
 | front desk rows with the phone typed into the name field and the phone column empty | 7 |
 
 Phones are written in five formats (+34 612 345 678 · 612345678 · 0034 612-345-678 · (+34) 612 34 56 78 · +34612345678). Dates: web ISO (yyyy-mm-dd), portal ISO, front desk dd/mm/yyyy hh:mm, birth dates dd/mm/yyyy.
