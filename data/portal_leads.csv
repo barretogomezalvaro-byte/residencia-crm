@@ -1,0 +1,200 @@
+lead_id,portal,received_at,full_name,contact_email,phone,nationality,move_in_date,budget_eur,message
+HAW-0009,HousingAnywhere,2023-12-24,Francesca Greco,u6406239@reply.housinganywhere.example,+393095217931,IT,2024-09-01,700,What does the price include?
+HAW-0024,HousingAnywhere,2023-12-27,Julia Navarro Castro,u6725756@reply.housinganywhere.example,673426285,ES,2024-09-01,900,Is a single room available?
+UNP-0040,Uniplaces,2023-12-28,ÓSCAR VÁZQUEZ HERNÁNDEZ,u6575552@mail.uniplaces.example,0034 747-410-366,ES,2024-09-01,600,Do you have availability from September?
+SPT-0049,Spotahome,2023-12-29,MATTEO GRECO,u6693282@relay.spotahome.example,00393589368769,IT,2024-09-01,800,What does the price include?
+HAW-0004,HousingAnywhere,2023-12-31,Daniel Hernández Medina,u4436036@reply.housinganywhere.example,0034 634-528-483,ES,2024-09-01,700,Do you have availability from September?
+UNP-0044,Uniplaces,2023-12-31,Iván Ramos Gómez,u6441363@mail.uniplaces.example,742001501,ES,2024-09-01,1200,Do you have availability from September?
+SPT-0017,Spotahome,2024-01-12,Rodrigo Blanco Cortés,u5271696@relay.spotahome.example,+34 650 782 792,ES,2024-09-01,900,What does the price include?
+SPT-0043,Spotahome,2024-01-18,Noelia Pérez Torres,u4874379@relay.spotahome.example,+34779118665,ES,2024-09-01,600,What does the price include?
+SPT-0013,Spotahome,2024-01-27,Hugo Bernard,u7319922@relay.spotahome.example,+333372098334,FR,2024-09-01,600,
+HAW-0008,HousingAnywhere,2024-02-03,Rubén López Navarro,u5198331@reply.housinganywhere.example,+34 651 243 270,ES,2024-09-01,900,Can I visit before booking?
+SPT-0003,Spotahome,2024-02-10,HUGO FERNÁNDEZ MARÍN,u4390765@relay.spotahome.example,727762176,ES,2024-09-01,700,
+UNP-0002,Uniplaces,2024-02-12,Nerea Iglesias,u3797728@mail.uniplaces.example,(+34) 729 11 34 37,ES,2024-09-01,700,What does the price include?
+UNP-0020,Uniplaces,2024-02-16,Francesca Bianchi,u8168231@mail.uniplaces.example,,IT,2024-09-01,700,
+SPT-0011,Spotahome,2024-02-20,Ignacio Ramos,u2725843@relay.spotahome.example,,ES,2024-09-01,1000,
+SPT-0008,Spotahome,2024-03-01,Pablo Fernández,u1025143@relay.spotahome.example,(+34) 663 98 32 01,ES,2024-09-01,1200,Can I visit before booking?
+UNP-0003,Uniplaces,2024-03-03,Álvaro Hernández,u9393312@mail.uniplaces.example,,ES,2024-09-01,1000,Can I visit before booking?
+UNP-0010,Uniplaces,2024-03-09,Marta Molina,u9286535@mail.uniplaces.example,+34726605459,ES,2024-09-01,600,Can I visit before booking?
+SPT-0016,Spotahome,2024-03-12,Inés Muñoz Alonso,u2068108@relay.spotahome.example,,ES,2024-09-01,600,Is a single room available?
+SPT-0010,Spotahome,2024-03-24,Ignacio Núñez,u4960559@relay.spotahome.example,733005447,ES,2024-09-01,800,
+UNP-0030,Uniplaces,2024-03-24,Camille Bernard,u5649086@mail.uniplaces.example,+333040192303,FR,2024-09-01,600,Do you have availability from September?
+UNP-0033,Uniplaces,2024-03-24,INÉS DOMÍNGUEZ RODRÍGUEZ,u2184211@mail.uniplaces.example,+34 621 555 463,ES,2024-09-01,1000,What does the price include?
+SPT-0052,Spotahome,2024-03-25,Paula Gómez,u7237375@relay.spotahome.example,(+34) 608 13 27 84,ES,2024-09-01,800,Can I visit before booking?
+SPT-0021,Spotahome,2024-03-28,Rubén Ruiz,u4679569@relay.spotahome.example,(+34) 678 86 30 94,ES,2024-09-01,800,
+HAW-0007,HousingAnywhere,2024-04-03,Rodrigo Cortés González,u7551308@reply.housinganywhere.example,+34696326777,ES,2024-09-01,800,Do you have availability from September?
+SPT-0036,Spotahome,2024-04-06,Hugo Sánchez Cortés,u9714713@relay.spotahome.example,0034 635-990-101,ES,2024-09-01,1200,
+UNP-0017,Uniplaces,2024-04-09,Louis Moreau,u1112818@mail.uniplaces.example,+333373435188,FR,2024-09-01,700,Can I visit before booking?
+UNP-0022,Uniplaces,2024-04-11,GUILLERMO ORTIZ,u9023993@mail.uniplaces.example,,ES,2024-09-01,900,Is a single room available?
+UNP-0008,Uniplaces,2024-04-12,Camila Rojas,u8475689@mail.uniplaces.example,,MX,2024-09-01,1200,Do you have availability from September?
+SPT-0047,Spotahome,2024-04-14,Lucía Moreno,u4739310@relay.spotahome.example,+34622815474,ES,2024-09-01,700,What does the price include?
+UNP-0012,Uniplaces,2024-04-16,Inés Vázquez,u2876788@mail.uniplaces.example,0034 639-389-322,ES,2024-09-01,800,What does the price include?
+SPT-0015,Spotahome,2024-04-19,Elena Castro Gómez,u9230076@relay.spotahome.example,,ES,2024-09-01,1000,Is a single room available?
+SPT-0041,Spotahome,2024-04-26,Sergio Moreno,u2217442@relay.spotahome.example,+34 635 000 420,ES,2024-09-01,800,What does the price include?
+SPT-0001,Spotahome,2024-05-12,Óscar Domínguez,u6390533@relay.spotahome.example,(+34) 702 02 17 45,ES,2024-09-01,1000,Can I visit before booking?
+UNP-0027,Uniplaces,2024-05-13,Lena Weber,u4052220@mail.uniplaces.example,00493509952346,DE,2024-09-01,1000,Do you have availability from September?
+UNP-0036,Uniplaces,2024-05-13,MARÍA RODRÍGUEZ,u7763709@mail.uniplaces.example,606166374,ES,2024-09-01,800,
+UNP-0005,Uniplaces,2024-05-15,Álvaro Muñoz Ramírez,u4706203@mail.uniplaces.example,761070946,ES,2024-09-01,1000,Can I visit before booking?
+HAW-0014,HousingAnywhere,2024-05-16,Inés Rodríguez Ramos,u3669682@reply.housinganywhere.example,,ES,2024-09-01,900,
+SPT-0014,Spotahome,2024-05-25,Mario Garrido,u9563981@relay.spotahome.example,+34 713 023 520,ES,2024-09-01,900,Do you have availability from September?
+SPT-0005,Spotahome,2024-05-29,Rodrigo Marín Sanz,u1536944@relay.spotahome.example,,ES,2024-09-01,1000,
+UNP-0004,Uniplaces,2024-06-09,Lena Weber,u8701173@mail.uniplaces.example,+493760432759,DE,2024-09-01,800,Can I visit before booking?
+UNP-0013,Uniplaces,2024-06-10,Óscar Ortiz Ruiz,u9808866@mail.uniplaces.example,(+34) 719 62 85 37,ES,2024-09-01,600,Is a single room available?
+HAW-0018,HousingAnywhere,2024-06-16,Alba Moreno,u6927525@reply.housinganywhere.example,,ES,2024-09-01,900,
+UNP-0026,Uniplaces,2024-06-27,PABLO HERNÁNDEZ,u4375589@mail.uniplaces.example,,ES,2024-09-01,1200,
+SPT-0064,Spotahome,2024-12-18,Iván González,u5143622@relay.spotahome.example,,ES,2025-09-01,1200,Is a single room available?
+UNP-0024,Uniplaces,2024-12-19,Nerea Serrano Gil,u1585019@mail.uniplaces.example,+34 693 656 065,ES,2025-09-01,900,What does the price include?
+UNP-0006,Uniplaces,2024-12-24,Inés Ramos,u6398856@mail.uniplaces.example,,ES,2025-09-01,600,
+HAW-0040,HousingAnywhere,2024-12-30,Lucía Blanco,u5759989@reply.housinganywhere.example,,ES,2025-09-01,1200,What does the price include?
+SPT-0034,Spotahome,2025-01-07,Adrián Gutiérrez Gil,u5709055@relay.spotahome.example,+34734568315,ES,2025-09-01,1000,Do you have availability from September?
+UNP-0025,Uniplaces,2025-01-11,Santiago Vargas,u2762769@mail.uniplaces.example,,MX,2025-09-01,700,Is a single room available?
+SPT-0062,Spotahome,2025-01-12,Julia Rubio Romero,u6539952@relay.spotahome.example,+34671477887,ES,2025-09-01,700,What does the price include?
+SPT-0004,Spotahome,2025-01-17,Lorenzo Rossi,u5640336@relay.spotahome.example,+393814348161,IT,2025-09-01,1000,
+UNP-0039,Uniplaces,2025-01-17,Claudia Ruiz,u1680071@mail.uniplaces.example,632961596,ES,2025-09-01,800,
+SPT-0007,Spotahome,2025-01-18,Francesca Rossi,u2441520@relay.spotahome.example,00393411847430,IT,2025-09-01,800,
+UNP-0029,Uniplaces,2025-01-19,Matteo Ricci,u2564795@mail.uniplaces.example,+393547225300,IT,2025-09-01,1000,Can I visit before booking?
+HAW-0037,HousingAnywhere,2025-01-23,Chiara Ricci,u1316865@reply.housinganywhere.example,+393941039857,IT,2025-09-01,900,What does the price include?
+SPT-0044,Spotahome,2025-01-30,Marta Gutiérrez,u3143152@relay.spotahome.example,,ES,2025-09-01,1200,Do you have availability from September?
+HAW-0017,HousingAnywhere,2025-02-01,Ainhoa Romero Rodríguez,u9615115@reply.housinganywhere.example,(+34) 618 98 57 28,ES,2025-09-01,1000,Is a single room available?
+UNP-0011,Uniplaces,2025-02-03,Álvaro Garrido Blanco,u7018506@mail.uniplaces.example,0034 743-762-416,ES,2025-09-01,900,Is a single room available?
+HAW-0039,HousingAnywhere,2025-02-07,Andrea Álvarez Díaz,u1676933@reply.housinganywhere.example,,ES,2025-09-01,600,Is a single room available?
+UNP-0014,Uniplaces,2025-02-10,Sergio García,u7353425@mail.uniplaces.example,(+34) 661 64 96 37,ES,2025-09-01,800,Do you have availability from September?
+UNP-0054,Uniplaces,2025-02-12,Jonas Weber,u3909266@mail.uniplaces.example,+493506264795,DE,2025-09-01,700,What does the price include?
+HAW-0019,HousingAnywhere,2025-02-17,Laura García,u5049546@reply.housinganywhere.example,,ES,2025-09-01,600,Do you have availability from September?
+UNP-0048,Uniplaces,2025-02-18,Chiara Rossi,u8968320@mail.uniplaces.example,+393530149736,IT,2025-09-01,600,
+HAW-0032,HousingAnywhere,2025-02-26,Felix Müller,u3368178@reply.housinganywhere.example,+493267293355,DE,2025-09-01,800,Can I visit before booking?
+UNP-0021,Uniplaces,2025-02-28,Grace Smith,u2743402@mail.uniplaces.example,0015558276495,US,2025-09-01,700,Can I visit before booking?
+HAW-0006,HousingAnywhere,2025-03-04,Daniel Marín Sanz,u1193764@reply.housinganywhere.example,658386927,ES,2025-09-01,900,Can I visit before booking?
+UNP-0034,Uniplaces,2025-03-06,Claudia Marín Gómez,u4415174@mail.uniplaces.example,,ES,2025-09-01,600,
+HAW-0011,HousingAnywhere,2025-03-09,CLAUDIA PÉREZ,u4922507@reply.housinganywhere.example,743014723,ES,2025-09-01,1200,Can I visit before booking?
+HAW-0050,HousingAnywhere,2025-03-10,Javier Alonso,u4332048@reply.housinganywhere.example,(+34) 678 85 57 00,ES,2025-09-01,900,
+HAW-0033,HousingAnywhere,2025-03-15,Rocío Gómez,u9346183@reply.housinganywhere.example,,ES,2025-09-01,700,Is a single room available?
+SPT-0038,Spotahome,2025-03-15,Camille Bernard,u5274832@relay.spotahome.example,,FR,2025-09-01,900,What does the price include?
+UNP-0063,Uniplaces,2025-03-15,Marta Díaz,u9168589@mail.uniplaces.example,+34655778287,ES,2025-09-01,1000,Can I visit before booking?
+SPT-0018,Spotahome,2025-03-17,Paula Romero Sánchez,u9569711@relay.spotahome.example,,ES,2025-09-01,1200,
+UNP-0051,Uniplaces,2025-03-22,Rocío Navarro,u2712900@mail.uniplaces.example,,ES,2025-09-01,600,Do you have availability from September?
+HAW-0054,HousingAnywhere,2025-03-29,Alba Fernández,u1622171@reply.housinganywhere.example,(+34) 606 84 13 61,ES,2025-09-01,600,Do you have availability from September?
+SPT-0032,Spotahome,2025-04-04,Grace Brown,u7695005@relay.spotahome.example,+15551469271,US,2025-09-01,800,Can I visit before booking?
+UNP-0031,Uniplaces,2025-04-09,NOELIA CASTRO SÁNCHEZ,u6297733@mail.uniplaces.example,+34 604 734 257,ES,2025-09-01,700,Is a single room available?
+UNP-0018,Uniplaces,2025-04-16,Marcos Núñez Blanco,u3839279@mail.uniplaces.example,652462107,ES,2025-09-01,800,What does the price include?
+HAW-0002,HousingAnywhere,2025-04-18,Marcos Gil Rodríguez,u1873629@reply.housinganywhere.example,+34 619 120 221,ES,2025-09-01,1000,Is a single room available?
+SPT-0055,Spotahome,2025-04-21,Rocío Alonso,u7730717@relay.spotahome.example,,ES,2025-09-01,800,Is a single room available?
+UNP-0035,Uniplaces,2025-04-24,Claudia Núñez Sanz,u2241818@mail.uniplaces.example,0034 749-076-686,ES,2025-09-01,1200,Can I visit before booking?
+UNP-0028,Uniplaces,2025-04-27,Guillermo Ramos Marín,u7433373@mail.uniplaces.example,+34 661 443 570,ES,2025-09-01,1200,What does the price include?
+UNP-0062,Uniplaces,2025-04-30,Marta Díaz,u8094261@mail.uniplaces.example,,ES,2025-09-01,600,What does the price include?
+UNP-0057,Uniplaces,2025-05-04,Sofía Blanco Gómez,u8057634@mail.uniplaces.example,659168576,ES,2025-09-01,800,What does the price include?
+HAW-0055,HousingAnywhere,2025-05-05,Marcos Álvarez,u1302263@reply.housinganywhere.example,(+34) 796 84 93 33,ES,2025-09-01,900,
+UNP-0016,Uniplaces,2025-05-09,Jorge Sánchez Sánchez,u6504225@mail.uniplaces.example,+34 712 713 805,ES,2025-09-01,700,What does the price include?
+HAW-0023,HousingAnywhere,2025-05-24,EMILY JOHNSON,u8839762@reply.housinganywhere.example,,US,2025-09-01,700,Can I visit before booking?
+UNP-0068,Uniplaces,2025-05-28,Iván González,u7731469@mail.uniplaces.example,,ES,2025-09-01,800,What does the price include?
+HAW-0001,HousingAnywhere,2025-05-29,Daniel Rodríguez,u5928285@reply.housinganywhere.example,+34634041480,ES,2025-09-01,800,
+UNP-0037,Uniplaces,2025-05-30,Nerea Sanz Marín,u8306687@mail.uniplaces.example,(+34) 762 25 46 22,ES,2025-09-01,800,Can I visit before booking?
+SPT-0019,Spotahome,2025-05-31,Olivia Taylor,u7803024@relay.spotahome.example,0015559402058,US,2025-09-01,700,Is a single room available?
+SPT-0012,Spotahome,2025-06-04,Andrea Hernández,u4340907@relay.spotahome.example,0034 691-151-551,ES,2025-09-01,600,Do you have availability from September?
+UNP-0071,Uniplaces,2025-06-04,Alba Fernández,u9497897@mail.uniplaces.example,,ES,2025-09-01,1000,What does the price include?
+UNP-0050,Uniplaces,2025-06-08,Rubén Molina,u7043049@mail.uniplaces.example,,ES,2025-09-01,1200,
+UNP-0042,Uniplaces,2025-06-16,Rubén Rubio García,u4894001@mail.uniplaces.example,+34641833349,ES,2025-09-01,1000,Is a single room available?
+HAW-0022,HousingAnywhere,2025-06-17,Lena Weber,u8776539@reply.housinganywhere.example,+493139064661,DE,2025-09-01,1200,Is a single room available?
+UNP-0066,Uniplaces,2025-06-17,Lorenzo Ricci,u5916732@mail.uniplaces.example,00393219674014,IT,2025-09-01,600,Do you have availability from September?
+SPT-0048,Spotahome,2025-06-20,Rubén Martínez Gil,u5127746@relay.spotahome.example,,ES,2025-09-01,900,
+HAW-0010,HousingAnywhere,2025-06-22,Nerea Gómez,u7962243@reply.housinganywhere.example,+34638318561,ES,2025-09-01,700,Do you have availability from September?
+UNP-0045,Uniplaces,2025-06-27,Alba Vázquez,u2752592@mail.uniplaces.example,,ES,2025-09-01,1000,What does the price include?
+UNP-0046,Uniplaces,2025-06-28,Alba Vázquez,u1593953@mail.uniplaces.example,699516958,ES,2025-09-01,800,
+SPT-0020,Spotahome,2025-07-01,Olivia Brown,u6175049@relay.spotahome.example,+15551115420,US,2025-09-01,600,What does the price include?
+HAW-0034,HousingAnywhere,2025-07-03,Rocío Gómez,u3933606@reply.housinganywhere.example,+34 670 701 934,ES,2025-09-01,800,Do you have availability from September?
+UNP-0049,Uniplaces,2025-07-21,Chiara Rossi,u5330673@mail.uniplaces.example,00393530149736,IT,2025-09-01,1200,Can I visit before booking?
+HAW-0051,HousingAnywhere,2025-07-24,Javier Alonso,u2981938@reply.housinganywhere.example,678855700,ES,2025-09-01,1000,Do you have availability from September?
+HAW-0013,HousingAnywhere,2025-12-21,ÓSCAR JIMÉNEZ,u9061254@reply.housinganywhere.example,+34640469058,ES,2026-09-01,800,Is a single room available?
+UNP-0009,Uniplaces,2025-12-21,Sergio Muñoz Ortiz,u1123588@mail.uniplaces.example,696435631,ES,2026-09-01,1000,Can I visit before booking?
+UNP-0052,Uniplaces,2025-12-27,Daniel Sánchez,u5182584@mail.uniplaces.example,,ES,2026-09-01,800,Can I visit before booking?
+HAW-0021,HousingAnywhere,2026-01-02,Mario González,u7675965@reply.housinganywhere.example,(+34) 768 60 62 15,ES,2026-09-01,900,Is a single room available?
+SPT-0037,Spotahome,2026-01-02,INÉS MEDINA,u1255376@relay.spotahome.example,,ES,2026-09-01,900,What does the price include?
+HAW-0016,HousingAnywhere,2026-01-09,Ethan Miller,u8195984@reply.housinganywhere.example,+15553741786,US,2026-09-01,700,Can I visit before booking?
+SPT-0045,Spotahome,2026-01-13,Daniel Blanco Navarro,u3129538@relay.spotahome.example,(+34) 735 52 73 18,ES,2026-09-01,800,
+UNP-0007,Uniplaces,2026-01-18,María Martínez,u8772340@mail.uniplaces.example,,ES,2026-09-01,900,
+SPT-0002,Spotahome,2026-01-22,Marcos Medina Ramos,u7829943@relay.spotahome.example,798755935,ES,2026-09-01,600,Do you have availability from September?
+SPT-0030,Spotahome,2026-01-24,Javier Muñoz Martín,u3150087@relay.spotahome.example,(+34) 635 59 02 27,ES,2026-09-01,700,Do you have availability from September?
+UNP-0001,Uniplaces,2026-02-01,Elena Díaz,u6123370@mail.uniplaces.example,(+34) 602 50 03 10,ES,2026-09-01,700,Do you have availability from September?
+UNP-0015,Uniplaces,2026-02-01,Marta García,u7566349@mail.uniplaces.example,,ES,2026-09-01,1000,Do you have availability from September?
+SPT-0067,Spotahome,2026-02-03,Inés Domínguez González,u8698014@relay.spotahome.example,+34768481603,ES,2026-09-01,900,
+SPT-0042,Spotahome,2026-02-13,James Smith,u9580108@relay.spotahome.example,0015550400294,US,2026-09-01,1000,Do you have availability from September?
+SPT-0054,Spotahome,2026-02-17,Mia Fischer,u4480778@relay.spotahome.example,+493086804479,DE,2026-09-01,700,Can I visit before booking?
+UNP-0041,Uniplaces,2026-02-17,Guillermo Gil,u5677630@mail.uniplaces.example,(+34) 720 61 56 97,ES,2026-09-01,900,What does the price include?
+SPT-0028,Spotahome,2026-02-18,Isabella Ramírez,u8006612@relay.spotahome.example,,MX,2026-09-01,600,
+HAW-0027,HousingAnywhere,2026-02-24,Mia Fischer,u9664828@reply.housinganywhere.example,+493086804479,DE,2026-09-01,900,Can I visit before booking?
+HAW-0038,HousingAnywhere,2026-02-24,Claudia Fernández Ramos,u3966769@reply.housinganywhere.example,0034 645-945-253,ES,2026-09-01,800,Can I visit before booking?
+SPT-0023,Spotahome,2026-02-24,Julia Iglesias Ortiz,u9891795@relay.spotahome.example,0034 606-448-182,ES,2026-09-01,600,Do you have availability from September?
+HAW-0045,HousingAnywhere,2026-02-27,Lena Schmidt,u7829840@reply.housinganywhere.example,+493470131802,DE,2026-09-01,900,Is a single room available?
+SPT-0009,Spotahome,2026-02-28,INÉS GÓMEZ,u3432950@relay.spotahome.example,749744746,ES,2026-09-01,800,Is a single room available?
+UNP-0019,Uniplaces,2026-03-07,Marcos Marín Pérez,u4078196@mail.uniplaces.example,(+34) 613 03 32 96,ES,2026-09-01,800,Can I visit before booking?
+UNP-0038,Uniplaces,2026-03-10,Javier Fernández,u9094247@mail.uniplaces.example,687974544,ES,2026-09-01,1000,
+SPT-0046,Spotahome,2026-03-11,Claudia Muñoz,u7283461@relay.spotahome.example,753942466,ES,2026-09-01,900,
+SPT-0031,Spotahome,2026-03-15,MARÍA MUÑOZ SERRANO,u8812075@relay.spotahome.example,(+34) 708 27 57 03,ES,2026-09-01,1000,Can I visit before booking?
+HAW-0015,HousingAnywhere,2026-03-18,Íñigo Martín,u9783349@reply.housinganywhere.example,(+34) 741 04 37 79,ES,2026-09-01,900,What does the price include?
+SPT-0024,Spotahome,2026-03-28,Andrea Ramos,u4215722@relay.spotahome.example,+34 630 026 549,ES,2026-09-01,1200,Can I visit before booking?
+HAW-0028,HousingAnywhere,2026-03-29,Marcos Moreno Torres,u8949197@reply.housinganywhere.example,+34 606 459 294,ES,2026-09-01,900,Is a single room available?
+SPT-0025,Spotahome,2026-04-04,JORGE RUIZ,u5051811@relay.spotahome.example,,ES,2026-09-01,1200,Can I visit before booking?
+HAW-0012,HousingAnywhere,2026-04-11,Chiara Romano,u9075853@reply.housinganywhere.example,00393559283198,IT,2026-09-01,800,Can I visit before booking?
+SPT-0039,Spotahome,2026-04-13,Javier Domínguez Díaz,u7716893@relay.spotahome.example,+34652657192,ES,2026-09-01,900,What does the price include?
+SPT-0035,Spotahome,2026-04-14,Louis Dubois,u4183230@relay.spotahome.example,+333099845981,FR,2026-09-01,600,Is a single room available?
+SPT-0026,Spotahome,2026-04-17,Álvaro Garrido,u9522423@relay.spotahome.example,607561079,ES,2026-09-01,600,What does the price include?
+SPT-0058,Spotahome,2026-04-18,Lucía Ruiz,u4857610@relay.spotahome.example,,ES,2026-09-01,600,What does the price include?
+HAW-0020,HousingAnywhere,2026-04-23,Ethan Taylor,u7190706@reply.housinganywhere.example,,US,2026-09-01,700,Do you have availability from September?
+HAW-0005,HousingAnywhere,2026-04-25,Daniel Molina,u7341418@reply.housinganywhere.example,0034 741-884-942,ES,2026-09-01,1200,Do you have availability from September?
+UNP-0043,Uniplaces,2026-04-28,Elena Navarro,u3468544@mail.uniplaces.example,+34618752044,ES,2026-09-01,900,Is a single room available?
+HAW-0003,HousingAnywhere,2026-04-30,Carmen Romero Sanz,u3912790@reply.housinganywhere.example,0034 797-563-041,ES,2026-09-01,600,Is a single room available?
+SPT-0066,Spotahome,2026-05-01,Sergio Sánchez,u8518390@relay.spotahome.example,0034 740-116-502,ES,2026-09-01,1000,What does the price include?
+HAW-0057,HousingAnywhere,2026-05-09,Inés Gómez,u5036223@reply.housinganywhere.example,,ES,2026-09-01,1200,What does the price include?
+UNP-0073,Uniplaces,2026-05-14,Marcos Núñez Blanco,u2667987@mail.uniplaces.example,,DE,2026-09-01,800,Is a single room available?
+SPT-0040,Spotahome,2026-05-16,Matteo Bianchi,u9256476@relay.spotahome.example,00393529228175,IT,2026-09-01,800,Can I visit before booking?
+HAW-0043,HousingAnywhere,2026-05-19,Ignacio Sanz González,u5785477@reply.housinganywhere.example,,ES,2026-09-01,1000,
+SPT-0033,Spotahome,2026-05-21,ÓSCAR GONZÁLEZ JIMÉNEZ,u3128344@relay.spotahome.example,+34 630 101 133,ES,2026-09-01,1000,
+SPT-0051,Spotahome,2026-05-25,Pablo Navarro Sanz,u6044733@relay.spotahome.example,+34658256754,ES,2026-09-01,600,Do you have availability from September?
+SPT-0069,Spotahome,2026-05-25,Marcos Marín Pérez,u6718320@relay.spotahome.example,,ES,2026-09-01,800,
+HAW-0056,HousingAnywhere,2026-05-27,Sofía Domínguez,u3011812@reply.housinganywhere.example,,MX,2026-09-01,600,Do you have availability from September?
+SPT-0022,Spotahome,2026-06-06,Felix Weber,u7004597@relay.spotahome.example,00493887288510,DE,2026-09-01,800,Do you have availability from September?
+UNP-0032,Uniplaces,2026-06-10,Íñigo Álvarez,u4820549@mail.uniplaces.example,0034 715-332-674,ES,2026-09-01,900,Do you have availability from September?
+SPT-0006,Spotahome,2026-06-13,Marta Muñoz Gómez,u1910072@relay.spotahome.example,(+34) 679 98 53 84,ES,2026-09-01,600,Can I visit before booking?
+SPT-0027,Spotahome,2026-06-16,Rocío González Iglesias,u2532115@relay.spotahome.example,0034 626-799-169,ES,2026-09-01,1200,Is a single room available?
+HAW-0029,HousingAnywhere,2026-06-19,Guillermo Pérez,u4304507@reply.housinganywhere.example,+34 765 334 426,ES,2026-09-01,1200,
+UNP-0023,Uniplaces,2026-06-21,Laura Vázquez,u4196631@mail.uniplaces.example,+34 659 933 803,ES,2026-09-01,700,What does the price include?
+SPT-0029,Spotahome,2026-06-30,Alba Díaz Sánchez,u9157804@relay.spotahome.example,,ES,2026-09-01,1200,Is a single room available?
+SPT-0050,Spotahome,2026-07-01,FELIX WAGNER,u4089128@relay.spotahome.example,+493343248619,DE,2026-09-01,700,Can I visit before booking?
+HAW-0044,HousingAnywhere,2026-07-04,Lena Schmidt,u1855004@reply.housinganywhere.example,00493470131802,DE,2026-09-01,1200,
+HAW-0026,HousingAnywhere,2026-07-11,Álvaro Sanz Moreno,u2393890@reply.housinganywhere.example,+34775310992,ES,2026-09-01,800,Can I visit before booking?
+UNP-0061,Uniplaces,2026-07-18,Óscar Ortiz,u4224566@mail.uniplaces.example,796458115,ES,2026-09-01,600,
+UNP-0047,Uniplaces,2026-07-28,Álvaro Sanz Moreno,u9885045@mail.uniplaces.example,(+34) 775 31 09 92,ES,2026-09-01,1000,Can I visit before booking?
+UNP-0072,Uniplaces,2026-07-29,Matteo Romano,u9808409@mail.uniplaces.example,,IT,2026-09-01,600,What does the price include?
+SPT-0068,Spotahome,2026-12-18,Sergio Jiménez,u5853119@relay.spotahome.example,,ES,2027-09-01,800,Is a single room available?
+HAW-0046,HousingAnywhere,2026-12-22,Sofía Navarro,u9446838@reply.housinganywhere.example,,ES,2027-09-01,1200,What does the price include?
+HAW-0030,HousingAnywhere,2026-12-30,Rocío Castro,u4849647@reply.housinganywhere.example,+34672075503,ES,2027-09-01,600,Do you have availability from September?
+UNP-0060,Uniplaces,2027-01-02,Matteo Greco,u7142263@mail.uniplaces.example,,IT,2027-09-01,1200,Can I visit before booking?
+SPT-0060,Spotahome,2027-01-04,Leire Cortés,u8949009@relay.spotahome.example,,ES,2027-09-01,700,Can I visit before booking?
+HAW-0052,HousingAnywhere,2027-01-15,Javier García Molina,u8921925@reply.housinganywhere.example,,ES,2027-09-01,800,Do you have availability from September?
+HAW-0025,HousingAnywhere,2027-02-03,Claudia Sánchez Martínez,u2440486@reply.housinganywhere.example,666607091,ES,2027-09-01,600,Do you have availability from September?
+UNP-0055,Uniplaces,2027-02-14,Marcos Castro Díaz,u4734410@mail.uniplaces.example,+34716565373,ES,2027-09-01,1200,
+UNP-0056,Uniplaces,2027-02-26,Marcos Castro Díaz,u4889806@mail.uniplaces.example,+34 716 565 373,ES,2027-09-01,800,
+SPT-0065,Spotahome,2027-02-27,Emily Johnson,u5582520@relay.spotahome.example,,US,2027-09-01,1200,
+HAW-0047,HousingAnywhere,2027-03-26,Daniel Gutiérrez López,u4872623@reply.housinganywhere.example,647802105,ES,2027-09-01,700,Can I visit before booking?
+UNP-0064,Uniplaces,2027-03-28,Lucía Serrano Pérez,u9725487@mail.uniplaces.example,731963608,ES,2027-09-01,1000,Can I visit before booking?
+HAW-0048,HousingAnywhere,2027-04-08,Jonas Weber,u6797400@reply.housinganywhere.example,+493219212060,DE,2027-09-01,600,
+SPT-0063,Spotahome,2027-04-14,Adrián Hernández Jiménez,u2672897@relay.spotahome.example,,ES,2027-09-01,700,Is a single room available?
+UNP-0059,Uniplaces,2027-05-02,Noelia Jiménez,u7181592@mail.uniplaces.example,+34756683021,ES,2027-09-01,800,Can I visit before booking?
+SPT-0059,Spotahome,2027-05-12,Hugo Gil,u2426672@relay.spotahome.example,,ES,2027-09-01,800,
+UNP-0070,Uniplaces,2027-05-13,Claudia Gil Ruiz,u6709607@mail.uniplaces.example,0034 628-111-832,ES,2027-09-01,1000,What does the price include?
+UNP-0058,Uniplaces,2027-05-24,Hugo Gil,u1852758@mail.uniplaces.example,+34665461999,ES,2027-09-01,1200,What does the price include?
+UNP-0067,Uniplaces,2027-05-26,Gonzalo Gómez,u8651882@mail.uniplaces.example,764173653,ES,2027-09-01,1200,Is a single room available?
+HAW-0042,HousingAnywhere,2027-05-27,Gonzalo Gómez,u1608074@reply.housinganywhere.example,(+34) 764 17 36 53,ES,2027-09-01,700,Do you have availability from September?
+HAW-0041,HousingAnywhere,2027-05-31,Álvaro Domínguez,u7322015@reply.housinganywhere.example,+34653165273,ES,2027-09-01,700,What does the price include?
+HAW-0035,HousingAnywhere,2027-06-10,Íñigo Alonso,u5176674@reply.housinganywhere.example,,ES,2027-09-01,800,Do you have availability from September?
+HAW-0049,HousingAnywhere,2027-06-15,Claudia Gil Ruiz,u1515745@reply.housinganywhere.example,+34 628 111 832,ES,2027-09-01,900,Do you have availability from September?
+UNP-0065,Uniplaces,2027-06-24,Álvaro Domínguez,u2479531@mail.uniplaces.example,,ES,2027-09-01,800,Do you have availability from September?
+UNP-0053,Uniplaces,2027-06-29,Javier García,u6516336@mail.uniplaces.example,0034 639-107-387,ES,2027-09-01,600,Is a single room available?
+SPT-0061,Spotahome,2027-07-05,Noelia Jiménez,u1415913@relay.spotahome.example,756683021,ES,2027-09-01,700,Can I visit before booking?
+SPT-0056,Spotahome,2027-07-06,Rocío Castro,u4537570@relay.spotahome.example,0034 672-075-503,ES,2027-09-01,800,Do you have availability from September?
+UNP-0069,Uniplaces,2027-07-09,Sofía Navarro,u9506501@mail.uniplaces.example,0034 692-107-530,ES,2027-09-01,700,Is a single room available?
+SPT-0053,Spotahome,2027-07-12,Claudia Sánchez Martínez,u1665351@relay.spotahome.example,666607091,ES,2027-09-01,600,Is a single room available?
+SPT-0057,Spotahome,2027-07-13,Guillermo Muñoz,u7787857@relay.spotahome.example,+34 781 171 438,ES,2027-09-01,1000,Do you have availability from September?
+HAW-0036,HousingAnywhere,2027-07-15,Santiago Rojas,u2297728@reply.housinganywhere.example,,MX,2027-09-01,600,Is a single room available?
+HAW-0053,HousingAnywhere,2027-07-20,Javier García Molina,u8087387@reply.housinganywhere.example,737210189,ES,2027-09-01,600,What does the price include?
+HAW-0031,HousingAnywhere,2027-07-29,Javier García,u7250352@reply.housinganywhere.example,,ES,2027-09-01,600,Do you have availability from September?
