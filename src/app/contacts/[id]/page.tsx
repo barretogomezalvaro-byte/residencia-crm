@@ -123,13 +123,13 @@ export default async function ContactPage({ params }: { params: Promise<{ id: st
       <Card title={`Sources resolved · ${L.length} rows`} className="mt-4" aside={<Link href="/model#rule" className="text-xs text-teal-800 hover:underline">the identity rule →</Link>}>
         <div className="overflow-x-auto">
           <table className="w-full min-w-[640px] text-sm">
-            <thead className="text-left text-xs text-stone-500"><tr><th className="py-1 font-normal">Source row</th><th className="font-normal">What the source says</th><th className="font-normal">Pass</th><th className="font-normal">Matched by</th></tr></thead>
+            <thead className="text-left text-xs text-stone-500"><tr><th className="py-1 pr-3 font-normal">Source row</th><th className="pr-3 font-normal">What the source says</th><th className="pr-3 font-normal">Pass</th><th className="font-normal">Matched by</th></tr></thead>
             <tbody>
               {nonFd.map((l) => {
                 const r = rawOf(l);
                 return (
                   <tr key={l.source_row_id} className="border-t border-stone-100 align-top">
-                    <td className="py-2 pr-3"><SourceChip source={l.source_name} /> <span className="font-mono text-xs">{l.source_row_id}</span></td>
+                    <td className="whitespace-nowrap py-2 pr-3"><SourceChip source={l.source_name} /> <span className="font-mono text-xs">{l.source_row_id}</span></td>
                     <td className="py-2 pr-3 text-xs text-stone-600">
                       {l.source_name === "web" && r && <>{r.first_name} {r.last_name} · <code className="break-all">{r.email || "(empty email)"}</code> · {r.phone || "(no phone)"} · {r.academic_year} · {r.status}</>}
                       {l.source_name === "portal" && r && <>{r.portal}: {r.full_name} · <code className="break-all">{r.contact_email}</code> · {r.phone || "(no phone)"} · move-in {r.move_in_date}</>}
@@ -141,7 +141,7 @@ export default async function ContactPage({ params }: { params: Promise<{ id: st
               })}
               {Object.entries(fdByMethod).map(([m, ls]) => (
                 <tr key={m} className="border-t border-stone-100 align-top">
-                  <td className="py-2 pr-3"><SourceChip source="frontdesk" /> <span className="text-xs">{ls.length} rows</span></td>
+                  <td className="whitespace-nowrap py-2 pr-3"><SourceChip source="frontdesk" /> <span className="text-xs">{ls.length} {ls.length === 1 ? "row" : "rows"}</span></td>
                   <td className="py-2 pr-3 text-xs text-stone-600">as written at reception: {[...new Set(ls.map((l) => rawOf(l)?.full_name))].slice(0, 3).map((n) => `“${n}”`).join(", ")}</td>
                   <td className="py-2 pr-3 tabular-nums">{ls[0].pass}</td>
                   <td className="py-2 text-xs">{m}</td>
