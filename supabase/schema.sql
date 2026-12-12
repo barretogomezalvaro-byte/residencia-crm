@@ -163,6 +163,8 @@ create table contact_source_link (                        -- the ONLY bridge bet
   original_contact_id  bigint not null references contact(id),
   pass                 int not null check (pass between 1 and 5),
   match_method         text not null,
+  match_score          numeric generated always as (case pass when 1 then 1.0 when 2 then 0.9 when 3 then 0.8 when 4 then 0.5 end) stored,
+                                                      -- how sure the rule is: email 1.0, phone+name 0.9, room 0.8, review 0.5, new person none
   linked_at            timestamptz not null default clock_timestamp(),
   primary key (source_name, source_row_id)
 );

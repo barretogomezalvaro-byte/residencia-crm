@@ -30,6 +30,22 @@ So nobody at REB could answer three simple questions: **who renews, which portal
 
 Who pays (the student, the family or a scholarship) is recorded on each **stay**. Parents are never people in the CRM: they never live here and REB never markets to them.
 
+## The model in one picture
+
+```
+  web applications ─┐
+  portal leads ─────┼──<  contact_source_link  >──  contact (REB-000123)  ──<  contact_identifier
+  front desk ───────┘     one row per source row      │  lifecycle, consent      every email / phone seen
+     (raw, untouched)     pass · method · score        │
+                                                       ├──< stay          one signed contract per year: room, rent, who pays
+                                                       ├──< interaction   every application, enquiry, check-in, event, tour
+                                                       ├──  review_queue  possible duplicates a person must decide on
+                                                       └──  merged_into   a merged record is kept, pointing at the survivor
+  contact_profile (derived attributes) ──> audience_base (consent + usable email) ──> segment (JSON rule, live count)
+```
+
+Full page with keys and cardinality: *Data model* in the app.
+
 ## The identity rule
 
 Each source row goes through five passes; the first one that matches wins. Web applications go first, then portal leads, then the front desk.
@@ -85,6 +101,15 @@ Running it again attaches 0 rows and creates 0 people.
 | Journey | Residents of 2026-27 who have not applied for 2027-28, from 1 Feb 2027 | Three renewal emails; exits on application; excludes recent incidents and segment A; fixed 10% control group by REB ID; success = +5 points in renewal applications by 31 Mar 2027 |
 
 Full specification in the app, under *Activation plan*.
+
+A saved segment stores the **rule**, not the list: reopening it runs it again, so the count changes as people apply, renew or leave. The CSV export has four fields only: REB ID (to trace any row back), first name (to personalise), email (the channel) and lifecycle stage (to choose the message). Phone, birth date, nationality, rent and who pays stay inside the CRM: a campaign does not need them, and every extra field is extra risk if the file leaks.
+
+## What I would build next
+
+1. **Ask for consent at the front desk**, at check-in. Reception sees every resident, but today only the web form collects consent, so half the base cannot be emailed.
+2. **A review screen for staff** with approve and reject buttons and a login, instead of doing it in the database.
+3. **Import the real portal exports and the booking system** on a schedule, so the CRM updates itself every night.
+4. **Measure the renewal journey** against its control group in March 2027 and keep it only if it adds renewals.
 
 ## How it is built
 

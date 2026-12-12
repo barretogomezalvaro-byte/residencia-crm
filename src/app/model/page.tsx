@@ -1,4 +1,6 @@
 import { REPO } from "@/lib/site";
+import { db, isConfigured } from "@/lib/supabase";
+import { fmt } from "@/lib/format";
 import { Card, IDENTITY_RULE, PageHeader } from "@/components/ui";
 
 const SOURCES = [
@@ -24,7 +26,14 @@ const VIEWS = [
   ["dq_panel · resolution_summary", "The numbers on the data-quality page."],
 ] as const;
 
-export default function Model() {
+export const dynamic = "force-dynamic";
+
+type PassRow = { pass: number; rule: string; source_rows: number };
+
+export default async function Model() {
+  const passes: PassRow[] = isConfigured ? ((await db().from("resolution_summary").select("*")).data ?? []) : [];
+  const countOf = (n: number) => passes.find((p) => p.pass === n)?.source_rows;
+  const total = passes.reduce((a, p) => a + p.source_rows, 0);
   return (
     <>
       <PageHeader kicker="Data model" title="Tables, identifiers, relationships and the identity rule">
@@ -68,6 +77,13 @@ src_frontdesk ────────┘      (one row per source row)  │  �
 contact ──< stay           (view: signed web applications, one per academic year)
 contact ──< interaction    (view: every source row, through the link table)
 contact ──  contact_profile ──> audience_base ──> segment (JSON rule, counted live)`}</pre>
+        <ul className="mt-4 list-disc space-y-1 pl-5 text-sm text-stone-600">
+          <li><b>contact 1 — N contact_source_link</b>: one person has many source rows; one source row belongs to exactly one person (primary key on source_name + source_row_id).</li>
+          <li><b>Source tables 1 — 0..1 contact_source_link</b>: a raw row is linked once, or stays unresolved. The source tables never point at a contact themselves.</li>
+          <li><b>contact 1 — N contact_identifier</b>: every email and phone seen; the same family phone can belong to two siblings.</li>
+          <li><b>contact 0..1 — N contact (merged_into)</b>: a merged record keeps its row and points at the survivor.</li>
+          <li><b>contact 1 — 0..N stay</b>: at most one signed contract per academic year.</li>
+        </ul>
       </Card>
 
       <Card title="3 · Business views" className="mt-4">
@@ -87,10 +103,12 @@ contact ──  contact_profile ──> audience_base ──> segment (JSON rule
           {IDENTITY_RULE.map(([n, t, d]) => (
             <li key={n} className="flex gap-3 rounded-xl border border-stone-200 bg-white p-4 shadow-sm">
               <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-teal-800 text-sm font-semibold text-white">{n}</span>
-              <div><div className="font-medium text-stone-900">{t}</div><div className="text-sm text-stone-600">{d}</div></div>
+              <div className="flex-1"><div className="font-medium text-stone-900">{t}</div><div className="text-sm text-stone-600">{d}</div></div>
+              {countOf(Number(n)) != null && <div className="text-right"><div className="text-xl font-semibold tabular-nums text-teal-800">{fmt(countOf(Number(n)))}</div><div className="text-xs text-stone-500">source rows</div></div>}
             </li>
           ))}
         </ol>
+        {total > 0 && <p className="mt-3 text-sm text-stone-600">Of {fmt(total)} source rows: {fmt(countOf(1))} on email, {fmt(countOf(2))} on phone + first name, {fmt(countOf(3))} on name + room, {fmt(countOf(4))} sent to review, {fmt(countOf(5))} new people, and {fmt(countOf(6))} left unresolved. Every link stores its pass, its match method and a match score (1.0 email, 0.9 phone, 0.8 room, 0.5 review).</p>}
         <div className="mt-4 rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-900">
           <div className="font-medium">What it refuses to merge</div>
           <ul className="mt-1 list-disc space-y-1 pl-5">

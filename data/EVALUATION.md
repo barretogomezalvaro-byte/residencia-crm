@@ -50,6 +50,6 @@ Second run: 1673 already linked, 5 unresolved. Contacts before / after re-runnin
 
 - Renewal window 2027-28: 93 match the rule, 65 reachable after the consent floor
 - Top decile: priority room booking: 15 match the rule, 11 reachable after the consent floor
-- Applicants who never signed: conversion: 37 match the rule, 29 reachable after the consent floor
+- Applicants who never signed: conversion: 36 match the rule, 28 reachable after the consent floor
 
 **Overall: PASS**

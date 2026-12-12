@@ -6,7 +6,7 @@ import { Card, ErrorBox, NotConfigured, SourceChip, StageBadge } from "@/compone
 
 export const dynamic = "force-dynamic";
 
-type Link_ = { source_name: string; source_row_id: string; pass: number; match_method: string; original_contact_id: number; linked_at: string };
+type Link_ = { source_name: string; source_row_id: string; pass: number; match_method: string; match_score: number | null; original_contact_id: number; linked_at: string };
 type Interaction = { source_name: string; source_row_id: string; occurred_at: string; kind: string; detail: string | null };
 
 const KIND: Record<string, string> = {
@@ -135,7 +135,7 @@ export default async function ContactPage({ params }: { params: Promise<{ id: st
                       {l.source_name === "portal" && r && <>{r.portal}: {r.full_name} · <code className="break-all">{r.contact_email}</code> · {r.phone || "(no phone)"} · move-in {r.move_in_date}</>}
                     </td>
                     <td className="py-2 pr-3 tabular-nums">{l.pass}</td>
-                    <td className="py-2 text-xs">{l.match_method}</td>
+                    <td className="py-2 text-xs">{l.match_method}{l.match_score != null && <span className="ml-1 text-stone-400">· score {l.match_score}</span>}</td>
                   </tr>
                 );
               })}
