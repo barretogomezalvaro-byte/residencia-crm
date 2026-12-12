@@ -46,7 +46,7 @@ Before matching, every value is cleaned (emails lower-cased, phones to +34…, a
 
 When a reviewer approves a match, the second record is **kept**, marked `merged_into` the survivor, so its old ID still resolves.
 
-## The numbers (4 Dec 2026)
+## The numbers (12 Dec 2026)
 
 **Rows taken by each pass** (1,678 source rows)
 
@@ -61,18 +61,20 @@ When a reviewer approves a match, the second record is **kept**, marked `merged_
 
 Running it again attaches 0 rows and creates 0 people.
 
-**Data quality** (393 people)
+**Human review.** Of the 31 records sent to review, I approved 3 (same nationality, and the portal enquiry came a few months before the web application) and rejected 2 (a German and a Mexican enquiry with the same name as a Spanish resident). 26 are still open. The 3 approved records are kept, marked `merged_into` the surviving person.
+
+**Data quality** (390 people)
 
 | Number | Value |
 |---|---|
-| Usable email | 275 of 393 people (70.0%) |
-| Email consent | 193 of 393 people (49.1%) |
-| Duplicates merged | 1,280 of 1,673 linked rows were attached to someone who already existed |
+| Usable email | 275 of 390 people (70.5%) |
+| Email consent | 193 of 390 people (49.5%) |
+| Duplicates merged | 1,283 of 1,673 linked rows were attached to someone who already existed (76.7%) |
 | Unresolved source rows | 5 of 1,678 |
-| No interaction in 24 months | 11 of 393 people |
-| Reachable on no channel | 58 of 393 people (portal leads who never left a phone) |
+| No interaction in 24 months | 8 of 390 people |
+| Reachable on no channel | 55 of 390 people (portal leads who never left a phone) |
 
-**Checked against the truth.** The data generator writes down the real person behind every row (`data/ground_truth.csv`). Against it: **0 CRM records mix two different people**; 27 of the 31 review items really are the same person and 4 are look-alikes the rule was right not to merge. Details in [`data/EVALUATION.md`](data/EVALUATION.md); the defects injected on purpose are listed in [`data/DEFECTS.md`](data/DEFECTS.md).
+**Checked against the truth.** The data generator writes down the real person behind every row (`data/ground_truth.csv`). Against it: **0 CRM records mix two different people**; 27 of the 31 review items really are the same person and 4 are look-alikes the rule was right not to merge. Details, before the human review, in [`data/EVALUATION.md`](data/EVALUATION.md); the defects injected on purpose are listed in [`data/DEFECTS.md`](data/DEFECTS.md).
 
 ## Activation plan
 
